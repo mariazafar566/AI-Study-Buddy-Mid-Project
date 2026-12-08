@@ -1,0 +1,15 @@
+
+
+
+streamlit
+google-genai
+langchain
+pypdf
+faiss-cpu
+python-dotenv
+
+
+streamlit
+google-genai
+python-dotenv
+pypdf
